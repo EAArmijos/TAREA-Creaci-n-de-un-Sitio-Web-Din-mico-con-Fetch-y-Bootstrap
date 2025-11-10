@@ -1,0 +1,138 @@
+/* conclusiones.css - Carousel con tema oscuro */
+
+/* Fondo del carousel */
+.carousel-responsive {
+    background: #1a1a2e; /* Fondo oscuro para el carousel */
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 3px solid #667eea;
+}
+
+/* Contenedor de imagen */
+.carousel-image-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 40%;
+    overflow: hidden;
+    background: #0c0c0c; /* Fondo negro mientras carga */
+}
+
+.carousel-img-responsive {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Indicadores con tema oscuro */
+.carousel-indicators {
+    margin-bottom: 15px;
+}
+
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 5px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 2px solid transparent;
+}
+
+.carousel-indicators button.active {
+    background-color: #667eea;
+    border-color: #fff;
+}
+
+/* Controles de navegación */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 50px;
+    height: 50px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(102, 126, 234, 0.8);
+    border-radius: 50%;
+    opacity: 0.8;
+    border: 2px solid #fff;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    opacity: 1;
+    background: #667eea;
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* Texto del caption */
+.carousel-caption {
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.95));
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 25px 20px 20px;
+}
+
+.carousel-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    margin-bottom: 0.5rem;
+}
+
+.carousel-subtitle {
+    font-size: 1.2rem;
+    color: #e9ecef;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+    opacity: 0.95;
+}
+
+/* Placeholders con colores oscuros */
+.carousel-img-responsive[src*="placeholder"] {
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .carousel-image-container {
+        padding-bottom: 60%;
+    }
+    
+    .carousel-title {
+        font-size: 1.5rem;
+    }
+    
+    .carousel-subtitle {
+        font-size: 1rem;
+    }
+    
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel-image-container {
+        padding-bottom: 70%;
+    }
+    
+    .carousel-title {
+        font-size: 1.3rem;
+    }
+    
+    .carousel-subtitle {
+        font-size: 0.9rem;
+    }
+}

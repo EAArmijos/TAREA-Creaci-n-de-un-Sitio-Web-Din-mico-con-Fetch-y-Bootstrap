@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <title>
+        MI DIARIO
+    </title>
+    <link rel="icon" type="image/x-icon" href="../publics/vendor/template/assets/favicon/favicon.ico">
+
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="../publics/vendor/template/assets/favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../publics/vendor/template/assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../publics/vendor/template/assets/favicon/favicon-16x16.png">
+    <!-- Font Awesome icons (free version)-->
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+    <!-- Google fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Varela+Round" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet" />
+    <!-- Core theme CSS (includes Bootstrap)-->
+    <link href="../publics/css/styles.css" rel="stylesheet" />
+    <!-- tabla -->
+    <link href="./publics/css/tabla.css" rel="stylesheet" />
+    <!-- conclusiones -->
+    <link href="./publics/css/conclusiones.css" rel="stylesheet" />
+    <!-- formulario -->
+    <link href="./publics/css/formulario.css" rel="stylesheet" />
+</head>
+
+<!-- main -->
+<main id="main-content">
+</main>
+
+<body id="page-top">
+    <!-- Navigation-->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+        <div class="container px-4 px-lg-5">
+            <a class="navbar-brand" href="./views/home.html" onclick="fn_cargarPagina(event, this.href)">ENZO CODE</a>
+            <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false"
+                aria-label="Toggle navigation">
+                Menu
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="./views/introduccion.html"
+                            onclick="fn_cargarPagina(event, this.href)">INTRODUCCION</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./views/tipos.html"
+                            onclick="fn_cargarPagina(event, this.href)">TIPOS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./views/conclusiones.html"
+                            onclick="fn_cargarPagina(event, this.href)">CONCLUSIONES</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./views/formulario.html"
+                            onclick="fn_cargarPagina(event, this.href)">FORMULARIO</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Footer-->
+    <footer class="footer bg-black small text-center text-white-50">
+        <div class="container px-4 px-lg-5">Copyright &copy; 2025</div>
+    </footer>
+    <!-- Bootstrap core JS-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Core theme JS-->
+    <script src="js/scripts.js"></script>
+    <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+    <!-- * *                               SB Forms JS                               * *-->
+    <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
+    <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+    <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+    <script>
+        function fn_cargarPagina(event, url) {
+            event.preventDefault();
+
+            const main = document.getElementById('main-content');
+            fetch(url)
+                .then(response => response.text()) //promesa al server
+                .then(request => main.innerHTML = request)
+        }
+        //llamar al metodo cuando inicia la pagina 
+        fn_cargarPagina(new Event('load'), "./views/home.html")
+    </script>
+    
+</body>
+
+</html>

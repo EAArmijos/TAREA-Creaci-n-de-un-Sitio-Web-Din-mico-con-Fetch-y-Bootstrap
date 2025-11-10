@@ -1,0 +1,279 @@
+<!-- Formulario-->
+<section class="formulario-section bg-black" id="formulario">
+    <br><br><br><br>
+    <div class="container px-4 px-lg-5">
+        <div class="row gx-4 gx-lg-5">
+            <div class="col-md-10 col-lg-8 mx-auto text-center">
+                <i class="fas fa-edit fa-2x mb-2 text-white"></i>
+                <h2 class="text-white mb-4">Registro Musical</h2>
+                <p class="text-white-50 mb-5">Únete a nuestra comunidad de amantes del rock y metal</p>
+                
+                <form class="form-musical" id="musicForm" action="/views/server.html" method="get" novalidate>
+                    <!-- Información Personal -->
+                    <div class="card bg-dark text-white mb-4">
+                        <div class="card-header bg-primary">
+                            <h5 class="mb-0"><i class="fas fa-user me-2"></i>Información Personal</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="nombre" class="form-label text-white">Nombre *</label>
+                                    <input type="text" class="form-control" id="nombre" name="nombre"
+                                           placeholder="Ej: Juan" 
+                                           required 
+                                           pattern="[A-Za-záéíóúñÑüÜ\s]{2,30}"
+                                           title="Solo letras y espacios (2-30 caracteres)"
+                                           maxlength="30">
+                                    <div class="invalid-feedback">
+                                        Solo se permiten letras y espacios (2-30 caracteres).
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="apellido" class="form-label text-white">Apellido *</label>
+                                    <input type="text" class="form-control" id="apellido" name="apellido"
+                                           placeholder="Ej: Pérez" 
+                                           required 
+                                           pattern="[A-Za-záéíóúñÑüÜ\s]{2,30}"
+                                           title="Solo letras y espacios (2-30 caracteres)"
+                                           maxlength="30">
+                                    <div class="invalid-feedback">
+                                        Solo se permiten letras y espacios (2-30 caracteres).
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label text-white">Email *</label>
+                                    <input type="email" class="form-control" id="email" name="email"
+                                           placeholder="ejemplo@gmail.com" 
+                                           required
+                                           pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                                           title="Formato: usuario@gmail.com"
+                                           maxlength="100">
+                                    <div class="invalid-feedback">
+                                        Por favor ingresa un email válido (ejemplo: usuario@gmail.com).
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="telefono" class="form-label text-white">Teléfono *</label>
+                                    <input type="tel" class="form-control" id="telefono" name="telefono"
+                                           placeholder="+593984458506" 
+                                           required
+                                           pattern="\+593[0-9]{9}"
+                                           title="Formato: +593 seguido de 9 dígitos"
+                                           maxlength="13">
+                                    <div class="invalid-feedback">
+                                        El formato debe ser +593 seguido de 9 dígitos (ejemplo: +593984458506).
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="password" class="form-label text-white">Contraseña *</label>
+                                    <input type="password" class="form-control" id="password" name="password"
+                                           placeholder="Mínimo 8 caracteres" 
+                                           required 
+                                           minlength="8"
+                                           pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d@$!%*?&]{8,}$"
+                                           title="Debe contener al menos una mayúscula, una minúscula y un número"
+                                           maxlength="20">
+                                    <div class="form-text text-white-50">
+                                        Mínimo 8 caracteres con mayúscula, minúscula y número.
+                                    </div>
+                                    <div class="invalid-feedback">
+                                        La contraseña debe tener 8-20 caracteres con al menos una mayúscula, minúscula y número.
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="confirmarPassword" class="form-label text-white">Confirmar contraseña *</label>
+                                    <input type="password" class="form-control" id="confirmarPassword" name="confirmarPassword"
+                                           placeholder="Repite tu contraseña" 
+                                           required
+                                           pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d@$!%*?&]{8,}$"
+                                           title="Debe coincidir con la contraseña anterior"
+                                           maxlength="20">
+                                    <div class="invalid-feedback">
+                                        Las contraseñas deben coincidir en formato.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Preferencias Musicales -->
+                    <div class="card bg-dark text-white mb-4">
+                        <div class="card-header bg-success">
+                            <h5 class="mb-0"><i class="fas fa-music me-2"></i>Preferencias Musicales</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="generoFavorito" class="form-label text-white">Género favorito *</label>
+                                    <select class="form-select" id="generoFavorito" name="generoFavorito" required>
+                                        <option value="" selected disabled>Selecciona tu género</option>
+                                        <option value="Hard Rock">Hard Rock</option>
+                                        <option value="Thrash Metal">Thrash Metal</option>
+                                        <option value="Heavy Metal">Heavy Metal</option>
+                                        <option value="Grunge">Grunge</option>
+                                        <option value="Progressive Metal">Progressive Metal</option>
+                                        <option value="Death Metal">Death Metal</option>
+                                        <option value="Black Metal">Black Metal</option>
+                                        <option value="Otros">Otros</option>
+                                    </select>
+                                    <div class="invalid-feedback">
+                                        Por favor selecciona tu género favorito.
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="bandaFavorita" class="form-label text-white">Banda favorita *</label>
+                                    <input type="text" class="form-control" id="bandaFavorita" name="bandaFavorita"
+                                           placeholder="Ej: Metallica" 
+                                           required 
+                                           pattern="[A-Za-záéíóúñÑüÜ0-9\s\-\&]{2,30}"
+                                           title="Solo letras, números, espacios y los caracteres - &"
+                                           maxlength="30">
+                                    <div class="invalid-feedback">
+                                        Solo se permiten letras, números, espacios y los caracteres - & (2-30 caracteres).
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="añosEscuchando" class="form-label text-white">Años escuchando *</label>
+                                    <input type="number" class="form-control" id="añosEscuchando" name="añosEscuchando"
+                                           placeholder="0" 
+                                           required
+                                           min="0" 
+                                           max="80"
+                                           step="1"
+                                           pattern="[0-9]+"
+                                           title="Solo números enteros (0-80)">
+                                    <div class="invalid-feedback">
+                                        Por favor ingresa un número válido entre 0 y 80.
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="conciertosAsistidos" class="form-label text-white">Conciertos asistidos *</label>
+                                    <input type="number" class="form-control" id="conciertosAsistidos" name="conciertosAsistidos"
+                                           placeholder="0" 
+                                           required
+                                           min="0" 
+                                           max="1000"
+                                           step="1"
+                                           pattern="[0-9]+"
+                                           title="Solo números enteros (0-1000)">
+                                    <div class="invalid-feedback">
+                                        Por favor ingresa un número válido entre 0 y 1000.
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="albumesColeccion" class="form-label text-white">Álbumes en colección *</label>
+                                <input type="number" class="form-control" id="albumesColeccion" name="albumesColeccion"
+                                       placeholder="0" 
+                                       required
+                                       min="0" 
+                                       max="5000"
+                                       step="1"
+                                       pattern="[0-9]+"
+                                       title="Solo números enteros (0-5000)">
+                                <div class="invalid-feedback">
+                                    Por favor ingresa un número válido entre 0 y 5000.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Información Adicional -->
+                    <div class="card bg-dark text-white mb-4">
+                        <div class="card-header bg-info">
+                            <h5 class="mb-0"><i class="fas fa-info-circle me-2"></i>Información Adicional</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label for="experiencia" class="form-label text-white">Tu experiencia musical</label>
+                                <textarea class="form-control" id="experiencia" name="experiencia"
+                                          rows="4" 
+                                          placeholder="Cuéntanos sobre tu experiencia con la música..."
+                                          maxlength="500"></textarea>
+                                <div class="form-text text-white-50">
+                                    Máximo 500 caracteres.
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="fechaNacimiento" class="form-label text-white">Fecha de nacimiento *</label>
+                                <input type="date" class="form-control" id="fechaNacimiento" name="fechaNacimiento"
+                                       required
+                                       min="1920-01-01" 
+                                       max="2010-12-31">
+                                <div class="invalid-feedback">
+                                    Por favor selecciona una fecha de nacimiento válida.
+                                </div>
+                            </div>
+                            
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="newsletter" name="newsletter" value="si" checked>
+                                <label class="form-check-label text-white-50" for="newsletter">
+                                    Suscribirme al newsletter
+                                </label>
+                            </div>
+                            
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="terminos" name="terminos" value="aceptado" required>
+                                <label class="form-check-label text-white-50" for="terminos">
+                                    Acepto los <a href="#!" class="text-warning">términos y condiciones</a> *
+                                </label>
+                                <div class="invalid-feedback">
+                                    Debes aceptar los términos y condiciones.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botones de acción -->
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                        <button type="submit" class="btn btn-primary btn-lg px-5">
+                            <i class="fas fa-paper-plane me-2"></i>Registrarse
+                        </button>
+                        <button type="reset" class="btn btn-outline-light btn-lg px-5">
+                            <i class="fas fa-redo me-2"></i>Limpiar
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Esperar a que el formulario esté disponible
+    setTimeout(function() {
+        const form = document.getElementById('musicForm');
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                // Validar el formulario
+                if (!this.checkValidity()) {
+                    e.preventDefault();
+                    this.classList.add('was-validated');
+                    return;
+                }
+                
+                // Validar que las contraseñas coincidan
+                const password = document.getElementById('password').value;
+                const confirmarPassword = document.getElementById('confirmarPassword').value;
+                
+                if (password !== confirmarPassword) {
+                    e.preventDefault();
+                    alert('Las contraseñas no coinciden');
+                    return;
+                }
+            });
+        }
+    }, 100);
+});
+</script>    
+</section>

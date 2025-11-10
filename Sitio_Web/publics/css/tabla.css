@@ -1,0 +1,142 @@
+/* ===== TABLA DE ARTISTAS ===== */
+.artists-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(30, 30, 50, 0.95);
+    margin: 30px auto;
+    box-shadow: 0 0 30px rgba(102, 126, 234, 0.5);
+    border: 3px solid #667eea;
+}
+
+.artists-table th,
+.artists-table td {
+    padding: 18px 15px;
+    text-align: center;
+    border: 2px solid #667eea;
+    color: #e0e0e0;
+    font-size: 15px;
+    position: relative; /* Puedes mantener esto si lo necesitas para otros efectos */
+}
+
+.artists-table thead th {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    vertical-align: middle;
+}
+
+.artists-table .header-main {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    font-size: 15px;
+    padding: 20px 15px;
+}
+
+.artists-table .header-sub {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-size: 13px;
+    padding: 15px 10px;
+}
+
+.artists-table tbody tr {
+    background: rgba(20, 20, 40, 0.7);
+}
+
+.artists-table tbody tr:hover {
+    background: rgba(0, 217, 255, 0.15) !important;
+    transition: all 0.3s ease;
+    transform: scale(1.01);
+}
+
+/* Nombres de artistas */
+.artist-name {
+    font-weight: bold;
+    color: #00d9ff !important;
+    font-size: 16px;
+    text-shadow: 0 0 10px rgba(0, 217, 255, 0.5);
+}
+
+/* Géneros con colores */
+.genre-hardrock {
+    color: #e74c3c !important;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.genre-thrash {
+    color: #c0392b !important;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.genre-heavy {
+    color: #95a5a6 !important;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.genre-grunge {
+    color: #7f8c8d !important;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Estados */
+.status-active {
+    color: #2ecc71 !important;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.status-inactive {
+    color: #f39c12 !important;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Filas de resumen */
+.summary-row {
+    background: rgba(0, 217, 255, 0.25) !important;
+    font-weight: bold;
+}
+
+.summary-row td {
+    color: #00d9ff !important;
+    border-color: #00d9ff !important;
+    font-size: 14px;
+    padding: 15px !important;
+    text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .artists-table {
+        font-size: 11px;
+    }
+    
+    .artists-table th,
+    .artists-table td {
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+    
+    .artist-name {
+        font-size: 13px;
+    }
+}
+.table-responsive {
+    overflow-x: hidden; /* Elimina la barra de desplazamiento horizontal */
+    margin: 2rem 0;
+}
+
+.artists-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(30, 30, 50, 0.95);
+    margin: 30px auto;
+    box-shadow: 0 0 30px rgba(102, 126, 234, 0.5);
+    border: 3px solid #667eea;
+    table-layout: fixed; /* Ayuda a controlar el ancho de las columnas */
+}

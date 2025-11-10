@@ -1,0 +1,108 @@
+<!-- Introducción con Multimedia -->
+<main>
+    <section class="about-section text-center" id="about">
+        <div class="container px-4 px-lg-5">
+
+            <header class="mb-5">
+                <h1 class="text-white mb-5 text-uppercase">INFLUENCIAS MUSICALES</h1>
+            </header>
+
+            <article class="row gx-4 gx-lg-5 justify-content-center align-items-center mb-5">
+
+                <div class="col-lg-4 col-md-6 mb-5 mb-lg-0 text-lg-start">
+
+                    <h2 class="text-white mb-4">TRASH METAL</h2>
+
+                    <p class="text-white-50 lead">
+                        Mis gustos musicales se desarrollaron inicialmente en la **música clásica** antes de evolucionar
+                        hacia el **Trash Metal**.
+                    </p>
+
+                    <p class="text-white-50 mt-4 mb-2">Bandas clave que definen mi estilo:</p>
+
+                    <ul class="list-unstyled text-white-50">
+                        <li><i class="fas fa-compact-disc me-2"></i> Metallica</li>
+                        <li><i class="fas fa-compact-disc me-2"></i> Megadeth</li>
+                        <li><i class="fas fa-compact-disc me-2"></i> Slayer</li>
+                        <li><i class="fas fa-compact-disc me-2"></i> Cannibal Corpse</li>
+                        <li><i class="fas fa-compact-disc me-2"></i> Led Zeppelin</li>
+                    </ul>
+                </div>
+
+                <aside class="col-lg-8 col-md-6">
+                    <img class="img-fluid rounded shadow-lg" 
+                         src="../publics/vendor/template/assets/img/doom.jpg"
+                         alt="Arte que representa el Trash Metal" 
+                         loading="lazy" />
+                </aside>
+
+            </article>
+
+            <!-- Sección de Video -->
+            <section class="multimedia-section mb-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="card bg-dark text-white shadow-lg">
+                            <div class="card-header bg-danger">
+                                <h3 class="mb-0"><i class="fas fa-video me-2"></i>Video Musical</h3>
+                            </div>
+                            <div class="card-body">
+                                <p class="text-white-50 mb-3">Experimenta la energía del Trash Metal</p>
+                                <video class="w-100 rounded" 
+                                       controls 
+                                       poster="../publics/vendor/template/assets/img/guitarra.jpg"
+                                       preload="metadata">
+                                    <source src="../publics/video/Yngwie Malmsteen - Trilogy Suite Op_ 5 Demo.mp4" type="video/mp4">
+                                    <source src="../publics/video/Yngwie Malmsteen - Trilogy Suite Op_ 5 Demo.mp4" type="video/webm">
+                                    Tu navegador no soporta el elemento de video.
+                                </video>
+                                <p class="text-white-50 mt-2 small">
+                                    <i class="fas fa-info-circle me-1"></i>
+                                    Yngwie Malmsteen en entrevista 
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Audio -->
+            <section class="multimedia-section mb-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="card bg-dark text-white shadow-lg">
+                            <div class="card-header bg-primary">
+                                <h3 class="mb-0"><i class="fas fa-music me-2"></i>Audio: Mi Canción Favorita</h3>
+                            </div>
+                            <div class="card-body">
+                                <p class="text-white-50 mb-3">Escucha un clásico del metal</p>
+                                <audio class="w-100" 
+                                       controls 
+                                       preload="metadata">
+                                    <source src="../publics/sound/Nirvana - The Man Who Sold The World (MTV Unplugged).mp3" type="audio/mpeg">
+                                    <source src="../publics/sound/Nirvana - The Man Who Sold The World (MTV Unplugged).mp3" type="audio/ogg">
+                                    Tu navegador no soporta el elemento de audio.
+                                </audio>
+                                <p class="text-white-50 mt-3 small">
+                                    <i class="fas fa-headphones me-1"></i>
+                                    Usa auriculares para una mejor experiencia
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Navegación -->
+            <footer class="row gx-4 gx-lg-5 justify-content-end mt-5">
+                <div class="col-auto">
+                    <a class="btn btn-primary btn-lg" href="views/tipos.html" onclick="fn_cargarPagina(event, this.href)">
+                        Siguiente Página
+                        <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </footer>
+
+        </div>
+    </section>
+</main>
